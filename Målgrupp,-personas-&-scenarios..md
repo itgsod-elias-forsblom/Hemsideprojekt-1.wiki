@@ -17,3 +17,7 @@ Birgitta Von Könberg är en 63årig tant som inte är speciellt duktig på hems
 Denise som är 22 år var tillsammans med hennes tjejgäng på restaurang Tranan i helgen, hon hade en otroligt trevligt kväll med sina vänninor och ville rekommendera restaurangen för andra. 
 
 När hon var inne och bokade bord så såg hon att det fanns en recensionsflik där man kunde recensera upplevelsen på restaurangen. Hon valde att gå in och skriva en recension på sin upplevelse och hoppas att andra kan ta del och kanske till och med åka dit och få uppleva det hon gjorde.
+
+--------------------------------------------------------------------------------------------------------------------
+
+Målen för kunderna med att besöka sidan kommer vara allt från att boka bord, till att undersöka om restaurangen är den de söker för kvällen, eventuellt för framtiden.
