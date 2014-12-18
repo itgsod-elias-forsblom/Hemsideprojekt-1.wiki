@@ -2,4 +2,4 @@
 ![](https://github.com/itgsod-elias-forsblom/Hemsideprojekt-1/blob/master/misc/Recensioner.png)
 ![](https://github.com/itgsod-elias-forsblom/Hemsideprojekt-1/blob/master/misc/restaurangen.png)
 ![](https://github.com/itgsod-elias-forsblom/Hemsideprojekt-1/blob/master/misc/om%20oss.png)
-![](https://github.com/itgsod-elias-forsblom/Hemsideprojekt-1/blob/master/misc/kontakt.png)
+![](https://github.com/itgsod-elias-forsblom/Hemsideprojekt-1/blob/master/misc/Kontakt.png)
