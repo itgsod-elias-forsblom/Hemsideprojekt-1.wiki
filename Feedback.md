@@ -1,1 +1,1 @@
-Daniel: 
+Daniel: Jag tyckte att scenariorna var verklighetstrogna och väldigt bra! Jag tyckte dock att gränssnitt designen var medelmåttigt okej jag tycker ni bör förenkla den för att göra det enklare att navigera sig till de grejer man vill använda för att förbättra det bör ni ändra lite på eran CRAP och inte överanvända Bold så att användarna verkligen ser det viktigaste
